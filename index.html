@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A/K LABEL | Moda Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700\&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#fafafa;
+color:#222;
+line-height:1.6;
+}
+
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url('https://images.unsplash.com/photo-1523381210434-271e8be1f52b');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero{
+max-width:800px;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:1.1rem;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 35px;
+background:#111;
+color:white;
+text-decoration:none;
+border-radius:8px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:white;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 20px rgba(0,0,0,.08);
+z-index:999;
+}
+
+.logo{
+font-size:1.4rem;
+font-weight:700;
+}
+
+.menu{
+display:flex;
+gap:30px;
+}
+
+.menu a{
+text-decoration:none;
+color:#222;
+font-weight:500;
+}
+
+.section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:50px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:280px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+text-align:center;
+}
+
+.card-content h3{
+margin-bottom:10px;
+}
+
+.stats{
+background:#111;
+color:white;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+padding:80px 8%;
+text-align:center;
+}
+
+.stat h2{
+font-size:3rem;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:15px;
+}
+
+.features{
+margin-top:25px;
+}
+
+.features li{
+margin-bottom:12px;
+}
+
+.faq{
+max-width:900px;
+margin:auto;
+}
+
+details{
+background:white;
+padding:20px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,.06);
+}
+
+summary{
+cursor:pointer;
+font-weight:600;
+}
+
+.contact{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+form{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+input,
+textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:8px;
+}
+
+textarea{
+height:150px;
+resize:none;
+}
+
+button{
+padding:15px 30px;
+background:#111;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+footer{
+background:#111;
+color:white;
+padding:40px;
+text-align:center;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.6rem;
+}
+
+.about,
+.contact{
+grid-template-columns:1fr;
+}
+
+.menu{
+display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">A/K LABEL</div>
+
+<div class="menu">
+<a href="#home">Start</a>
+<a href="#kolekcje">Kolekcje</a>
+<a href="#onas">O nas</a>
+<a href="#faq">FAQ</a>
+<a href="#kontakt">Kontakt</a>
+</div>
+</nav>
+
+<header id="home">
+
+<div class="hero">
+
+<h1>A/K LABEL</h1>
+
+<p>
+Moda, która podkreśla Twój styl.
+Nowoczesne kolekcje inspirowane światowymi trendami.
+</p>
+
+<a href="#kolekcje" class="btn">
+Zobacz kolekcję
+</a>
+
+</div>
+
+</header>
+
+<section class="section" id="kolekcje">
+
+<h2 class="title">Nasze Kolekcje</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+<div class="card-content">
+<h3>Buty</h3>
+<p>Stylowe modele na każdą okazję.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+<div class="card-content">
+<h3>Koszulki</h3>
+<p>Minimalizm i wygoda każdego dnia.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246">
+<div class="card-content">
+<h3>Spodnie</h3>
+<p>Idealne dopasowanie i komfort.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h2>20+</h2>
+<p>Kolekcji</p>
+</div>
+
+<div class="stat">
+<h2>530+</h2>
+<p>Sprzedanych produktów</p>
+</div>
+
+<div class="stat">
+<h2>500+</h2>
+<p>Zadowolonych klientów</p>
+</div>
+
+<div class="stat">
+<h2>530+</h2>
+<p>Wysłanych paczek</p>
+</div>
+
+</section>
+
+<section class="section" id="onas">
+
+<h2 class="title">Dlaczego my?</h2>
+
+<div class="about">
+
+<div>
+
+<p>
+A/K LABEL to marka odzieżowa tworzona z pasją.
+Łączymy wysoką jakość wykonania z najnowszymi trendami,
+aby zapewnić wyjątkowy styl każdemu klientowi.
+</p>
+
+<ul class="features">
+<li>✔ Najwyższa jakość materiałów</li>
+<li>✔ Światowe trendy</li>
+<li>✔ Unikalny design</li>
+<li>✔ Szeroka oferta</li>
+</ul>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b">
+
+</div>
+
+</section>
+
+<section class="section" id="faq">
+
+<h2 class="title">FAQ</h2>
+
+<div class="faq">
+
+<details>
+<summary>Jaki asortyment oferuje A/K LABEL?</summary>
+<p>Buty, koszulki, spodnie i inne elementy garderoby premium.</p>
+</details>
+
+<details>
+<summary>Jak dobrać odpowiedni rozmiar?</summary>
+<p>Przy każdym produkcie znajduje się tabela rozmiarów.</p>
+</details>
+
+<details>
+<summary>Czy mogę zwrócić produkt?</summary>
+<p>Tak, masz 14 dni na zwrot zgodnie z obowiązującymi przepisami.</p>
+</details>
+
+<details>
+<summary>Jakie metody płatności są dostępne?</summary>
+<p>BLIK, karta, przelew bankowy oraz szybkie płatności online.</p>
+</details>
+
+</div>
+
+</section>
+
+<section class="section" id="kontakt">
+
+<h2 class="title">Kontakt</h2>
+
+<div class="contact">
+
+<div>
+
+<h3>A/K LABEL</h3>
+
+<br>
+
+<p>📞 507 700 770</p>
+<p>📞 572 144 496</p>
+<p>✉ info@aklabel.pl</p>
+
+</div>
+
+<form>
+
+<input type="text" placeholder="Imię">
+
+<input type="email" placeholder="Email">
+
+<textarea placeholder="Twoja wiadomość"></textarea>
+
+<button type="submit">
+Wyślij
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>A/K LABEL</h3>
+
+<p>
+Moda tworzona z pasją.
+</p>
+
+</footer>
+
+</body>
+</html>
